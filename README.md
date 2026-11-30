@@ -5,6 +5,28 @@ These are the topics we are going to cover in class each day. Links to [example 
 ---
 ---
 
+# Day 26 - November 30  (👟Sprint 11)
+
+## Topics covered briefly
+- Finding the distance from a point to a line
+  - Use $Ax+By+C=0$
+- Linear interpolation for smooth movement
+
+
+<img src="./whiteboard/day23/a.jpg" alt="Description" style="max-width: 300px; max-height: 300px;">
+  
+<br/><br/>
+---
+---
+
+# Day 25 - November 23  (👟Sprint 10)
+
+
+
+<br/><br/>
+---
+---
+
 # Day 24 - November 18 - RectTransforms for the UP (🧑‍🏫Lecture 15)
 
 ## 💡New Idea: RectTransform
@@ -37,7 +59,7 @@ These are the topics we are going to cover in class each day. Links to [example 
 ---
 
 
-# Day 23 - November 16  (👟Sprint 10)
+# Day 23 - November 16  (👟Sprint 9)
 
 ## Topics covered briefly
 - Collision Layers
