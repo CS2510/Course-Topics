@@ -5,6 +5,42 @@ These are the topics we are going to cover in class each day. Links to [example 
 ---
 ---
 
+
+# Day 29 - December 9 - Publishing & Data-Driven Game Programming (🧑‍🏫Lecture 16)
+
+
+<img src="./whiteboard/day24/a.jpg" alt="Description" style="max-width: 300px; max-height: 300px;">
+<img src="./whiteboard/day24/b.jpg" alt="Description" style="max-width: 300px; max-height: 300px;">
+
+<br/><br/>
+---
+---
+
+# Day 28 - December 7  (👟Sprint 12)
+
+## Topics covered briefly
+
+<img src="./whiteboard/day23/a.jpg" alt="Description" style="max-width: 300px; max-height: 300px;">
+  
+<br/><br/>
+---
+---
+
+
+
+
+# Day 27 - December 2 - Behavior Trees (🧑‍🏫Lecture 16)
+
+
+<img src="./whiteboard/day24/a.jpg" alt="Description" style="max-width: 300px; max-height: 300px;">
+<img src="./whiteboard/day24/b.jpg" alt="Description" style="max-width: 300px; max-height: 300px;">
+
+<br/><br/>
+---
+---
+
+
+
 # Day 26 - November 30  (👟Sprint 11)
 
 ## Topics covered briefly
