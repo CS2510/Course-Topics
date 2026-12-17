@@ -6,11 +6,44 @@ These are the topics we are going to cover in class each day. Links to [example 
 ---
 
 
-# Day 29 - December 9 - Publishing & Data-Driven Game Programming (🧑‍🏫Lecture 16)
+# Day 29 - December 9 - Publishing & Networking Game Programming (🧑‍🏫Lecture 16)
+
+# Ways to publish a game
+## Major electronic distribution
+- Examples: Steam, App Store, etc.
+- Games often need a long time to be approved, so you need to bake that into your release timeline
+- Games often need numerous unique testers across a period of weeks
+- Some consoles have closed SDKs
+- Users have some minimum guarantees of quality and completeness
+
+## Minor electronic distribution
+- Examples: itch.io
+- Games need no approval
+- Users have no guarantees about quality and completeness
+
+## Publishing on itch.io
+- You need to have an `index.html` file in the root of your project
+  - You can have this file point to another .html file in your folder hierarchy
+
+```html
+<!DOCTYPE html>
+<meta http-equiv="refresh" content="0; url=./games/top-down/index.html">
+```
+
+- Zip up all of your folder contents
+- Upload to itch.io
+- Label the upload as something that can run in browser
+- Fill out a *long* form
+- Your game is live!
+- If you are concerned about someone understanding your code, consider an obfuscator
+  - Even with obfuscation, you cannot assume that your code cannot be understood or modified
+
+# Networking in Game Programming
+- Discussion about centralized and decentralized game programming
+- Discussion about time rewinding in realtime games
+- Discussion about security in network games
 
 
-<img src="./whiteboard/day24/a.jpg" alt="Description" style="max-width: 300px; max-height: 300px;">
-<img src="./whiteboard/day24/b.jpg" alt="Description" style="max-width: 300px; max-height: 300px;">
 
 <br/><br/>
 ---
@@ -19,9 +52,10 @@ These are the topics we are going to cover in class each day. Links to [example 
 # Day 28 - December 7  (👟Sprint 12)
 
 ## Topics covered briefly
+- You can do more games in CSCI 3510, ART 3170, Independent Studies, and Capstones
+- Procedural generation in invisible game objects
+- How to pause a game
 
-<img src="./whiteboard/day23/a.jpg" alt="Description" style="max-width: 300px; max-height: 300px;">
-  
 <br/><br/>
 ---
 ---
@@ -31,9 +65,47 @@ These are the topics we are going to cover in class each day. Links to [example 
 
 # Day 27 - December 2 - Behavior Trees (🧑‍🏫Lecture 16)
 
+## 🖼️Activity:
+- Look at the boss in a game. How would you describe their behavior?
+- Look at a game character will a pursuit behavior. How would you describe that behavior?
+- Think about the rules you follow when you came to class today. How would you describe the things you thought about?
 
-<img src="./whiteboard/day24/a.jpg" alt="Description" style="max-width: 300px; max-height: 300px;">
-<img src="./whiteboard/day24/b.jpg" alt="Description" style="max-width: 300px; max-height: 300px;">
+## 💡New Idea: AI abstraction
+- AI in games can be implemented at one of three levels of abstraction
+  - Simple if statements
+  - State machines
+  - Behaviors trees
+- There are other approaches, but these are the major methods of abstraction.
+  - What is abstracting AI important?
+    - It allows other people to work just on AI
+- Behavior trees are used throughout AAA games.
+- Unreal Engine pioneered behavior trees in the commerical game engine space, but other game engines have adopted them as well.
+- One advantage of Behavior Trees is that they are easy to represent and debug graphically.
+- Behavior trees are *trees* that a component traces when it makes a decision
+- Behavior trees are made of nodes.
+  - There are control nodes that determine the path the logic takes in the tree
+  - There are ?action node that update the state of game objects
+- Control nodes can have child nodes.
+- All nodes have to return one of three values
+  - SUCCESS - The node has completed its task
+    - For example, the NPC found the player, the NPC finished a patrol cycle, or a control node finished calling all of its children
+  - FAILURE - The node failed to complete its task
+    - For example, the NPC could not find the player, something is blocking the NPC from finishing a patrol cycle, or a control node had a child node that returned FAILURE.
+  - RUNNING - The node did not succeed or fail. It should be called again on the next update.
+    - For example, an NPC is still trying to find the player, the NPC is in the middle of a patrol cycle, or a control node had a child node that returned RUNNING
+
+## 👩‍💻Code Together:
+- Build the major conttrol nodes
+- Build ?action nodes
+- Put them together to control an NPC in a game
+
+## 🧭Ideas to explore on your own
+- There are lots of control nodes that we can't cover in a lecture
+  - Random pick nodes
+  - Invert nodes
+  - Look at AI you have implemented in your game. How could be convert that into behavior trees?
+
+
 
 <br/><br/>
 ---
